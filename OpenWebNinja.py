@@ -19,6 +19,8 @@ Examples:
   python OpenWebNinja.py "Accountant" "Washington, DC" --save owm_raw/accountant_dc.json
 """
 
+from __future__ import annotations
+
 import argparse
 import json
 import os
