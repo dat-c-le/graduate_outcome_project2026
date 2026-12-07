@@ -65,6 +65,9 @@ decisions made and the open issues.
    `templates/A1_input_placeholder.xlsx`, which has the A1 input's column
    headers and no students. Get the real registrar export, Master Sheet and so
    on from GMU storage.
+   For practice and training, use `Demo of 20 Records/` on GMU storage. It has
+   20 graduates with the output of every step. It holds real student data, so it
+   is not in this repo.
 4. Put the caches (`*_cache.json`) and raw-log folders (`*_raw/`,
    `pdl_*_raw__*/`) from GMU storage next to the scripts **before running
    anything**. If they're missing, the scripts don't stop: they start from
