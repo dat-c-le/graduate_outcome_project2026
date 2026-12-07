@@ -1,0 +1,8 @@
+# Python 3.13 (system Python on the original machine). Install with:
+#   python -m pip install -r requirements.txt
+pandas>=2.3
+openpyxl>=3.1
+requests>=2.32
+python-dotenv>=1.0
+anthropic>=2.4      # O*NET AI matching (--provider claude) and title_cleanup.py
+openai>=3.5         # O*NET AI matching with --provider azure (Azure OpenAI)

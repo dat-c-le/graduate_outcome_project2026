@@ -1,0 +1,45 @@
+# ALLOW-LIST: this repo lives inside the working project folder, which holds
+# student data (registrar exports, Master Sheet, PDL results), raw API logs and
+# API keys. Everything is ignored by default; only the files below are tracked.
+# To add a file to the repo, add a "!" line for it here, and first check that it
+# holds no student names, G Numbers, emails or keys.
+
+/*
+
+# Repo files
+!/.gitignore
+!/README.md
+!/requirements.txt
+!/.env.example
+
+# Scripts and launchers
+!/*.py
+!/*.bat
+# ...but never this scratch file: it has an API key typed into it
+/.py
+
+# Docs and diagram
+!/CLAUDE.md
+!/BLS_and_ONET_Salary_Scripts.md
+!/CCB_Pipeline_Dataflow_2026-12.drawio
+!/Handover/
+/Handover/*
+!/Handover/00_HANDOVER_PLAN.md
+
+# SOC decisions and public reference lists
+!/soc_crosswalk.xlsx
+!/onet_occupations.json
+
+# BLS OEWS scripts and the public SOC 2018 reference files (not results or raw logs)
+!/Salary Estimation/
+/Salary Estimation/*
+!/Salary Estimation/*.py
+!/Salary Estimation/reference/
+
+# Placeholder input file (column headers only, no students)
+!/templates/
+
+# Never, even inside allowed folders
+.env
+__pycache__/
+~$*
