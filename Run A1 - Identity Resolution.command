@@ -30,8 +30,23 @@ echo "  (or type N) to cancel safely without spending anything."
 echo "============================================================"
 echo
 
-if command -v python3 >/dev/null 2>&1; then
-    python3 pdl_a1_enrich.py --source "$SOURCE_FILE"
+# Use the project's own environment (.venv) if it exists, else the system python3.
+if [ -x ".venv/bin/python" ]; then
+    PY=".venv/bin/python"
+elif command -v python3 >/dev/null 2>&1; then
+    PY="python3"
+else
+    PY=""
+fi
+
+if [ -n "$PY" ] && ! "$PY" -c "import pandas, openpyxl, requests" >/dev/null 2>&1; then
+    echo "  ERROR: the Python packages this script needs are not installed."
+    echo "  In this folder, run once:"
+    echo "      python3 -m pip install -r requirements.txt"
+    echo "  If that says 'externally-managed-environment', run instead:"
+    echo "      python3 -m venv .venv && .venv/bin/python -m pip install -r requirements.txt"
+elif [ -n "$PY" ]; then
+    "$PY" pdl_a1_enrich.py --source "$SOURCE_FILE"
 else
     echo
     echo "  ERROR: Python 3 was not found on this Mac."

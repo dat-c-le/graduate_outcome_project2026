@@ -59,6 +59,11 @@ decisions made and the open issues.
 ## Setup
 
 1. Install Python 3.13, then run `python -m pip install -r requirements.txt`.
+   On a Mac use `python3 -m pip install -r requirements.txt`. If that says
+   *externally-managed-environment*, create a project environment instead:
+   `python3 -m venv .venv && .venv/bin/python -m pip install -r requirements.txt`.
+   The Mac launchers use `.venv` automatically when it exists. In VS Code,
+   pick it with *Python: Select Interpreter*.
 2. Copy `.env.example` to `.env` in the same folder and fill in your own keys.
    Never put a key in a script.
 3. Put the input workbooks in the same folder. The repo only has
