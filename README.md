@@ -76,6 +76,22 @@ decisions made and the open issues.
 Every script that calls a paid API has a `--max-calls` cap and a `--dry-run`
 mode. Run `--dry-run` first.
 
+### Launchers (double-click)
+
+| Step | Windows | Mac |
+|---|---|---|
+| A1 | `Run A1 - Identity Resolution.bat` | `Run A1 - Identity Resolution.command` |
+| B1 | `Run B1 - Profile Enrichment.bat` | `Run B1 - Profile Enrichment.command` |
+
+Each one shows what it will do, then asks `Proceed? [y/N]` before spending any
+PDL credits. To run a different file, edit the `SOURCE_FILE` (A1) or
+`INPUT_FILE` / `OUTPUT_FILE` (B1) line at the top.
+
+On a Mac, the first time macOS may refuse to open a `.command` file: right-click
+it, then **Open**, then **Open**. If it says it can't be executed, run
+`chmod +x *.command` once in the project folder. To run a launcher from a
+terminal instead: `./"Run A1 - Identity Resolution.command"`.
+
 ## Rules (full detail in CLAUDE.md)
 
 - **PDL credits are scarce** (under 80 as of 2026-09-14). Never call PDL in a loop without a logged cap, and never make a third paid attempt on a record.

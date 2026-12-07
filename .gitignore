@@ -8,6 +8,7 @@
 
 # Repo files
 !/.gitignore
+!/.gitattributes
 !/README.md
 !/requirements.txt
 !/.env.example
@@ -15,6 +16,7 @@
 # Scripts and launchers
 !/*.py
 !/*.bat
+!/*.command
 # ...but never this scratch file: it has an API key typed into it
 /.py
 
