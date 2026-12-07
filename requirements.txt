@@ -1,8 +1,15 @@
-# Python 3.13 (system Python on the original machine). Install with:
-#   python -m pip install -r requirements.txt
-pandas>=2.3
-openpyxl>=3.1
-requests>=2.32
-python-dotenv>=1.0
-anthropic>=2.4      # O*NET AI matching (--provider claude) and title_cleanup.py
-openai>=3.5         # O*NET AI matching with --provider azure (Azure OpenAI)
+# Python 3.9 or newer (3.13 on the original machine). Install with:
+#   Windows:  python -m pip install -r requirements.txt
+#   Mac:      python3 -m pip install -r requirements.txt
+#
+# A1 / B1 (PDL) and the salary scripts only need the first four.
+# If the full install fails, install those alone:
+#   python3 -m pip install pandas openpyxl requests python-dotenv
+pandas>=1.5
+openpyxl>=3.0
+requests>=2.28
+python-dotenv>=0.21
+
+# Only for O*NET AI matching (onet_semantic_salaries.py) and title_cleanup.py
+anthropic
+openai
